@@ -1,3 +1,3 @@
-[[Home]]
-[[Technical Documentation]]
-[[User Documentation]]
+- [[Home]]
+- [[Technical Documentation]]
+- [[User Documentation]]
