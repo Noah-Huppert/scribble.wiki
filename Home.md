@@ -10,6 +10,7 @@ Scribble is in early development. A lot of planning is being done so things are 
 - Finance
     - Accounts
     - Transactions
+    - Tags
     - Assets
     - Budgets
 - Custom views powered by SQL
