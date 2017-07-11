@@ -1,3 +1,5 @@
 - [[Home]]
 - [[Technical Documentation]]
+  - [[Development Plans|Technical-Documentation#development-plans]]
+    - [[0.1|0.1 Development Plan]]
 - [[User Documentation]]
